@@ -1,0 +1,22 @@
+
+> nextjs-f1gpt@0.1.0 build
+> next build
+
+▲ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1270.9ms
+  Running TypeScript ...
+Failed to compile.
+
+.next/types/validator.ts:62:39
+Type error: File 'D:/Project/Rag-bot/nextjs-f1gpt/app/api/chat/route.ts' is not a module.
+
+[0m [90m 60 |[39m {
+ [90m 61 |[39m   type __IsExpected[33m<[39m[33mSpecific[39m [36mextends[39m [33mRouteHandlerConfig[39m[33m<[39m[32m"/api/chat"[39m[33m>>[39m [33m=[39m [33mSpecific[39m
+[31m[1m>[22m[39m[90m 62 |[39m   [36mconst[39m handler [33m=[39m {} [36mas[39m [36mtypeof[39m [36mimport[39m([32m"../../app/api/chat/route.js"[39m)
+ [90m    |[39m                                       [31m[1m^[22m[39m
+ [90m 63 |[39m   type __Check [33m=[39m __IsExpected[33m<[39m[36mtypeof[39m handler[33m>[39m
+ [90m 64 |[39m   [90m// @ts-ignore[39m
+ [90m 65 |[39m   type __Unused [33m=[39m __Check[0m
+Next.js build worker exited with code: 1 and signal: null

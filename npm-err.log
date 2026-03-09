@@ -1,0 +1,33 @@
+npm error code ERESOLVE
+npm error ERESOLVE could not resolve
+npm error
+npm error While resolving: @langchain/textsplitters@0.1.0
+npm error Found: @langchain/core@1.1.31
+npm error node_modules/@langchain/core
+npm error   @langchain/core@"^1.1.31" from the root project
+npm error   peer @langchain/core@"^1.0.0" from @langchain/classic@1.0.22
+npm error   node_modules/@langchain/classic
+npm error     @langchain/classic@"1.0.22" from @langchain/community@1.1.22
+npm error     node_modules/@langchain/community
+npm error       @langchain/community@"^1.1.22" from the root project
+npm error   7 more (@langchain/textsplitters, @langchain/community, ...)
+npm error
+npm error Could not resolve dependency:
+npm error peer @langchain/core@">=0.2.21 <0.4.0" from @langchain/textsplitters@0.1.0
+npm error node_modules/@langchain/textsplitters
+npm error   @langchain/textsplitters@"^0.1.0" from the root project
+npm error
+npm error Conflicting peer dependency: @langchain/core@0.3.80
+npm error node_modules/@langchain/core
+npm error   peer @langchain/core@">=0.2.21 <0.4.0" from @langchain/textsplitters@0.1.0
+npm error   node_modules/@langchain/textsplitters
+npm error     @langchain/textsplitters@"^0.1.0" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error C:\Users\Tharindu\AppData\Local\npm-cache\_logs\2026-03-09T13_27_11_267Z-eresolve-report.txt
+npm error A complete log of this run can be found in: C:\Users\Tharindu\AppData\Local\npm-cache\_logs\2026-03-09T13_27_11_267Z-debug-0.log

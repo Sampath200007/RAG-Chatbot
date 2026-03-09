@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+* {
+    font-family: Verdana, Tahoma, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url("./assets/background.jpg");
+}
+
+main {
+    width: 80vw;
+    height: 80vh;
+    background: linear-gradient(to bottom, #f8f8f8, #cfcfcf);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+    text-align: justify;
+    color: #383838
+}
+
+section {
+    width: 100%;
+}
+
+section.populated {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: scroll;
+}
+
+.starter-text {
+    padding: 0 80px;
+}
+
+form {
+    height: 50px;
+    width: 100%;
+    display: flex;
+    border-top: #828282 solid 2px;
+    padding-top: 20px;
+    border-radius: 0 0 10px 10px;
+    overflow: hidden;
+
+}
+
+input.question-box {
+    width: 85%;
+    padding: 10px;
+    font-size: 15px;
+    color: #383838;
+    border: none;
+}
+
+input[type=submit] {
+    width: 15%;
+    padding: 10px;
+    font-size: 15px;
+    border: none;
+    color: #fff;
+    background-color: #411b8d;
+}
+
+input:focus {
+    outline: none;
+
+}
+
+.loader {
+    margin: 10px;
+    width: 60px;
+    aspect-ratio: 4;
+    background:
+        no-repeat radial-gradient(circle closest-side, #383838 90%, #0000) 0 50%,
+        no-repeat radial-gradient(circle closest-side, #383838 90%, #0000) 50% 50%,
+        no-repeat radial-gradient(circle closest-side, #383838 90%, #0000) 100% 50%;
+
+    background-size: calc(100%/3) 100%;
+    animation: loading 1s infinite linear;
+}
+
+@keyframes loading {
+    33% {
+        background-size: calc(100%/3) 0, calc(100%/3) 100%, calc(100%/3) 100%;
+    }
+
+    50% {
+        background-size: calc(100%/3) 100%, calc(100%/3) 0, calc(100%/3) 100%;
+    }
+
+    66% {
+        background-size: calc(100%/3) 100%, calc(100%/3) 100%, calc(100%/3) 0;
+    }
+}
+
+.bubble {
+    margin: 8px;
+    padding: 8px;
+    font-size: 15px;
+    border: none;
+    color: #383838;
+    box-shadow: #959da533 0 8px, 24px;
+    width: 80%;
+    text-align: left;
+}
+
+.prompt-suggestion-button {
+    margin: 8px;
+    padding: 12px 16px;
+    font-size: 14px;
+    border: 1px solid #e0e0e0;
+    background-color: #fff;
+    border-radius: 20px;
+    color: #383838;
+    box-shadow: #959da533 0 4px 12px;
+    cursor: pointer;
+    pointer-events: auto;
+    transition: all 0.2s ease;
+    z-index: 1;
+    position: relative;
+}
+
+.prompt-suggestion-button:hover {
+    background-color: #411b8d;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: #411b8d55 0 6px 16px;
+}
+
+.prompt-suggestion-button:active {
+    transform: translateY(0);
+    box-shadow: #411b8d33 0 2px 8px;
+}
+
+.prompt-suggestion-row {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    z-index: 1;
+    position: relative;
+    pointer-events: auto;
+}
+
+
+.bubble.user {
+    border-radius: 20px 20px 0 20px;
+    background-color: rgb(255, 224, 255);
+    margin-left: auto;
+}
+
+.userbubble {
+    border-radius: 20px 20px 0 20px;
+    background-color: rgb(255, 224, 255);
+    margin-left: auto;
+}
+
+.assistantbubble {
+    border-radius: 20px 20px 20px 0;
+    background-color: #dce7ffff;
+}

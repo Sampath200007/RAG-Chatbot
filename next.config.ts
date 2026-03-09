@@ -1,7 +1,13 @@
+// next.config.ts
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  serverExternalPackages: [
+    "@xenova/transformers",
+    "@langchain/community",
+    "sharp",
+    "onnxruntime-node",
+  ],
 };
 
 export default nextConfig;
